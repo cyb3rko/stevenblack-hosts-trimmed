@@ -3,10 +3,10 @@
 # This hosts file is a merged collection of hosts from reputable sources,
 # with a dash of crowd sourcing via GitHub
 #
-# Date: 03 December 2026 02:07:32 (UTC)
+# Date: 09 December 2026 02:32:11 (UTC)
 # The unified hosts file was not used while generating this file.
 # Extensions used to generate this file: fakenews, gambling, social
-# Number of unique domains: 12,745
+# Number of unique domains: 12,754
 #
 # Fetch the latest version of this file: https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling-social-only/hosts
 # Project home page: https://github.com/StevenBlack/hosts
@@ -2207,9 +2207,9 @@ youtubecensorship.com
 yubasuttertimes.com
 zombie.news
 # Title: hostsVN Gambling VN
-# Last modified: 08 Nov 2026 22:51 UTC+7
-# Version: 2611082251
-# Blocked: 4.054 domains
+# Last modified: 06 Dec 2026 23:08 UTC+7
+# Version: 2612062308
+# Blocked: 4.063 domains
 # Only include gambling domains (Vietnamese language)
 # Homepage: https://bigdargon.github.io/hostsVN/
 # GitHub: https://github.com/bigdargon/hostsVN
@@ -3338,6 +3338,7 @@ five88.world
 five88chinhhang.com
 fm88.com
 fm88.vip
+fo88.rugby
 for88.com
 fullbetvn.com
 fun-dangki.com
@@ -3548,6 +3549,7 @@ hit.club
 hit.club-gov.com
 hit1.club
 hit68.net
+hitam8.com
 hitclub.bi
 hitclub.blue
 hitclub.cafe
@@ -3583,6 +3585,8 @@ hot51.com
 hotlive.in
 hotlive8.vip
 hubet.com
+huvip.food
+huvip.surf
 i.b52.club
 i.go88.ca
 i.go88.com
@@ -4515,6 +4519,7 @@ play.haywin.space
 play.haywin.store
 play.haywin.training
 play.hit.club
+play.huvip.surf
 play.im99.com
 play.iwin.bio
 play.lo88.live
@@ -4635,6 +4640,7 @@ quangcaosanvip.com
 quayso88.com
 quaysogame.com
 quickraiseup.com
+quyquytam8.com
 racvl.fun
 record.income88.com
 red88.club
@@ -4827,6 +4833,7 @@ sk.xibet.tax
 sk.xibet.vu
 sk.xibet.wtf
 sk.xibet.you
+sk.zbet.archi
 sk.zbet.ws
 sky88.bet
 sky88.club
@@ -6231,12 +6238,14 @@ yylive.xyz
 z1.zbet.tv
 z1.zbet.ws
 zalomomo.com
+zbet.archi
 zbet.com
 zbet.dev
 zbet.fun
 zbet.me
 zbet.tv
 zbet.ws
+zbetchinhhang.com
 zet88.com
 zo.club
 zo1.win

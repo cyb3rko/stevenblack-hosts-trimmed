@@ -3,10 +3,10 @@
 # This hosts file is a merged collection of hosts from reputable sources,
 # with a dash of crowd sourcing via GitHub
 #
-# Date: 03 December 2026 02:07:32 (UTC)
+# Date: 09 December 2026 02:32:10 (UTC)
 # The unified hosts file was not used while generating this file.
 # Extensions used to generate this file: fakenews, gambling, porn, social
-# Number of unique domains: 89,506
+# Number of unique domains: 89,543
 #
 # Fetch the latest version of this file: https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling-porn-social-only/hosts
 # Project home page: https://github.com/StevenBlack/hosts
@@ -2201,9 +2201,9 @@ youtubecensorship.com
 yubasuttertimes.com
 zombie.news
 # Title: hostsVN Gambling VN
-# Last modified: 08 Nov 2026 22:51 UTC+7
-# Version: 2611082251
-# Blocked: 4.054 domains
+# Last modified: 06 Dec 2026 23:08 UTC+7
+# Version: 2612062308
+# Blocked: 4.063 domains
 # Only include gambling domains (Vietnamese language)
 # Homepage: https://bigdargon.github.io/hostsVN/
 # GitHub: https://github.com/bigdargon/hostsVN
@@ -3332,6 +3332,7 @@ five88.world
 five88chinhhang.com
 fm88.com
 fm88.vip
+fo88.rugby
 for88.com
 fullbetvn.com
 fun-dangki.com
@@ -3542,6 +3543,7 @@ hit.club
 hit.club-gov.com
 hit1.club
 hit68.net
+hitam8.com
 hitclub.bi
 hitclub.blue
 hitclub.cafe
@@ -3577,6 +3579,8 @@ hot51.com
 hotlive.in
 hotlive8.vip
 hubet.com
+huvip.food
+huvip.surf
 i.b52.club
 i.go88.ca
 i.go88.com
@@ -4509,6 +4513,7 @@ play.haywin.space
 play.haywin.store
 play.haywin.training
 play.hit.club
+play.huvip.surf
 play.im99.com
 play.iwin.bio
 play.lo88.live
@@ -4629,6 +4634,7 @@ quangcaosanvip.com
 quayso88.com
 quaysogame.com
 quickraiseup.com
+quyquytam8.com
 racvl.fun
 record.income88.com
 red88.club
@@ -4821,6 +4827,7 @@ sk.xibet.tax
 sk.xibet.vu
 sk.xibet.wtf
 sk.xibet.you
+sk.zbet.archi
 sk.zbet.ws
 sky88.bet
 sky88.club
@@ -6225,12 +6232,14 @@ yylive.xyz
 z1.zbet.tv
 z1.zbet.ws
 zalomomo.com
+zbet.archi
 zbet.com
 zbet.dev
 zbet.fun
 zbet.me
 zbet.tv
 zbet.ws
+zbetchinhhang.com
 zet88.com
 zo.club
 zo1.win
@@ -8956,9 +8965,9 @@ www.191slotsgo.cc
 nextbola.ac.id
 bolaku.sch.id
 # Title: hostsVN Adult VN
-# Last modified: 08 Nov 2026 22:51 UTC+7
-# Version: 2611082251
-# Blocked: 1.961 domains
+# Last modified: 06 Dec 2026 23:08 UTC+7
+# Version: 2612062308
+# Blocked: 1.989 domains
 # Only include adult domains (Vietnamese language)
 # Homepage: https://bigdargon.github.io/hostsVN/
 # GitHub: https://github.com/bigdargon/hostsVN
@@ -9078,6 +9087,7 @@ chich.live
 chich.pro
 chich.xyz
 chich69.co
+chichgaixinh.vip
 chichlive.biz
 chichlive.com
 chichlive.info
@@ -9318,6 +9328,7 @@ gaixinhthudam.net
 gay3x.top
 gaysex69.net
 genzsex.today
+getphimsexhay.com
 ggvn.xyz
 girlxinhblog.com
 girlxinhxinh.com
@@ -9545,12 +9556,14 @@ javsub.live
 javsub.mobi
 javsub.online
 javsub.xyz
+javsubs.pro
 javtiful.com
 javtop1.com
 javtop1.xyz
 javtopxx.com
 javuz.com
 javvietnam.net
+javvip.blog
 javvn.info
 javvn.org
 javxem.com
@@ -9592,6 +9605,7 @@ lenlut.blog
 lenlut.info
 lenlut.net
 lenlut.tv
+lenlutxx.blog
 linkclipsex.com
 live.mm1cloud.com
 live.sexviet88.pro
@@ -9665,6 +9679,7 @@ mobiblog.top
 mobiblog.us
 mobiblogtv.com
 moclon.cc
+moclon.pro
 moihay.com
 mtbshop.ru
 mtruyen18.com
@@ -9700,6 +9715,7 @@ phe18.vip
 pheclip.co
 pheclip.com
 pheclip.vip
+phetnhau.com
 phevkl.fun
 phevkl.link
 phim-heo.cc
@@ -9777,6 +9793,7 @@ phimjapan.vip
 phimjav.club
 phimjav.xyz
 phimjavhd.pro
+phimjavsex.blog
 phimkhongche.com
 phimkk.com
 phimkk.me
@@ -9787,6 +9804,7 @@ phimloanluan.net
 phimloanluan.org
 phimloz.ws
 phimmup.com
+phimmy.blog
 phimnguoilon.info
 phimnguoilon.online
 phimnguoilon.xyz
@@ -9818,6 +9836,7 @@ phimsex.space
 phimsex.top
 phimsex.vip
 phimsex102.net
+phimsex123.com
 phimsex13.net
 phimsex15.com
 phimsex18a.net
@@ -9949,6 +9968,7 @@ phimsextapthe.com
 phimsexteen.top
 phimsexthailan.com
 phimsexthailan.net
+phimsexthailan.vip
 phimsextile.com
 phimsextop.vip
 phimsextop1.com
@@ -9963,6 +9983,7 @@ phimsexviet.info
 phimsexviet.io
 phimsexviet.win
 phimsexviet.xyz
+phimsexvietcd.com
 phimsexvietnam.org
 phimsexvietnam.vip
 phimsexvietsub.cyou
@@ -9986,6 +10007,7 @@ phimsexyz.lol
 phimsez.net
 phimtoico.com
 phimtrantrui.com
+phimtrung.blog
 phimvideosxxx.monster
 phimvip.biz
 phimx.xyz
@@ -10132,6 +10154,7 @@ sexcuto.net
 sexdacbiet.asia
 sexdacbiet.pro
 sexdamvl.com
+sexdamvn.com
 sexdate.nl
 sexdcm.com
 sexdep.biz
@@ -10245,6 +10268,7 @@ sexsub.xyz
 sexsubjav.pro
 sexsubs.me
 sexsubviet.pro
+sexsubvn.blog
 sexsung.com
 sexteen.pro
 sexthailan.com
@@ -10321,6 +10345,7 @@ sexviet88.me
 sexviet88.net
 sexviet88.top
 sexviet88.xyz
+sexvietdam.blog
 sexviethay.com
 sexviethay.net
 sexviethay.org
@@ -10353,6 +10378,7 @@ sexvn2024.pro
 sexvnhay.com
 sexvnx.co
 sexvuto.net
+sexxhay.vip
 sexxinh.com
 sexxss.net
 sexzz.me
@@ -10425,6 +10451,7 @@ tinhduc.online
 tinhduc.org
 tinhmotdem.asia
 tintucgai.com
+tit3x.com
 tk66.tv
 top10jav.com
 top1sex.cc
@@ -10461,6 +10488,7 @@ truyen18.xyz
 truyen2u.net
 truyen321.net
 truyen3x.vip
+truyen69.com
 truyenc.com
 truyencogiaothao.info
 truyendam.org
@@ -10531,6 +10559,7 @@ tuoivl.com
 tut4k.net
 tuyensex3x.com
 tuyetpham.xyz
+tvlenlutxx.com
 twtgaixinh.com
 tzqctz.com
 up1.hhentai.net
@@ -10600,6 +10629,7 @@ viet69x.com
 viet69xxx.com
 viet69z.com
 vietfun.me
+vietjav.co.uk
 vietsex.info
 vietsex.me
 vietsex.org
@@ -10634,6 +10664,7 @@ vlxvn.beer
 vlxvn.bond
 vlxvn.com
 vlxvn.fans
+vlxvn.skin
 vlxvn.xin
 vlxx-phimsex.com
 vlxx-vip.com
@@ -10789,7 +10820,10 @@ www.xnxx.gold
 wwwxxx.pro
 x.javhd.co.uk
 x.phim18z.co.uk
+x.phimjavsex.blog
 x.phimsexsub.pw
+x.vietjav.co.uk
+x.xphim.co.uk
 x10.viet69.life
 x5.xxxviet.io
 xamvn.pro
@@ -10839,7 +10873,9 @@ xn--sexvitnam-zj7d.com
 xnhau.blog
 xnhau.city
 xnhau.io
+xnhau.meme
 xnhau.moe
+xnhau.pub
 xnxvn.org
 xnxx-com.net
 xnxx-vn.cc
@@ -10855,6 +10891,7 @@ xnxxvn.org
 xnxxvn.vip
 xnxxyou.com
 xoac69.xyz
+xphim.co.uk
 xphimsex.xyz
 xsub.day
 xsub.me
